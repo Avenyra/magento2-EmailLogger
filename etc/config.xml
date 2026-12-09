@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Avenyra. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <av_email_logger>
+            <general>
+                <enabled>0</enabled>
+                <disable_sending>0</disable_sending>
+                <log_retention_days>30</log_retention_days>
+            </general>
+        </av_email_logger>
+    </default>
+</config>

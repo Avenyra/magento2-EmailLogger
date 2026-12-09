@@ -1,0 +1,25 @@
+{
+  "av_email_log": {
+    "column": {
+      "entity_id": true,
+      "status": true,
+      "from_email": true,
+      "to_email": true,
+      "cc_email": true,
+      "bcc_email": true,
+      "subject": true,
+      "headers": true,
+      "body_html": true,
+      "body_text": true,
+      "error_message": true,
+      "created_at": true
+    },
+    "index": {
+      "AV_EMAIL_LOG_CREATED_AT": true,
+      "AV_EMAIL_LOG_STATUS": true
+    },
+    "constraint": {
+      "PRIMARY": true
+    }
+  }
+}

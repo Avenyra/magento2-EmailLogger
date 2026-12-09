@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Avenyra. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Framework\Mail\TransportInterface">
+        <plugin name="av_email_logger_transport"
+                type="Avenyra\EmailLogger\Plugin\TransportPlugin"
+                sortOrder="10"/>
+    </type>
+
+    <type name="Magento\Framework\View\Element\UiComponent\DataProvider\CollectionFactory">
+        <arguments>
+            <argument name="collections" xsi:type="array">
+                <item name="av_email_log_listing_data_source" xsi:type="string">Avenyra\EmailLogger\Model\ResourceModel\EmailLog\Grid\Collection</item>
+            </argument>
+        </arguments>
+    </type>
+    <virtualType name="Avenyra\EmailLogger\Model\ResourceModel\EmailLog\Grid\Collection"
+                 type="Magento\Framework\View\Element\UiComponent\DataProvider\SearchResult">
+        <arguments>
+            <argument name="mainTable" xsi:type="string">av_email_log</argument>
+            <argument name="resourceModel" xsi:type="string">Avenyra\EmailLogger\Model\ResourceModel\EmailLog</argument>
+        </arguments>
+    </virtualType>
+</config>
