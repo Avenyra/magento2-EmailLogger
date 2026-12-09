@@ -1,0 +1,123 @@
+.av-email-card {
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    background: #fff;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.av-email-card--preview {
+    margin-bottom: 0;
+}
+
+.av-email-card__header {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e3e3e3;
+    background: #fafafa;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.av-email-card__title {
+    padding: 10px 14px;
+    border-bottom: 1px solid #e3e3e3;
+    background: #fafafa;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #374151;
+    font-weight: 700;
+}
+
+.av-email-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #6b7280;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.av-email-label--inline {
+    margin-bottom: 0;
+    margin-right: 8px;
+}
+
+.av-email-subject {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.av-email-status {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.av-email-status--sent {
+    color: #15803d;
+    background: #f0fdf4;
+}
+
+.av-email-status--intercepted {
+    color: #1d4ed8;
+    background: #eff6ff;
+}
+
+.av-email-status--failed {
+    color: #b91c1c;
+    background: #fef2f2;
+}
+
+.av-email-status--default {
+    color: #374151;
+    background: #f3f4f6;
+}
+
+.av-email-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.av-email-meta-cell {
+    padding: 12px 14px;
+    border-right: 1px solid #e3e3e3;
+}
+
+.av-email-meta-cell:last-child {
+    border-right: 0;
+}
+
+.av-email-value {
+    font-size: 13px;
+    color: #1f2937;
+    word-break: break-word;
+}
+
+.av-email-error {
+    padding: 10px 14px;
+    border-top: 1px solid #fecaca;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 12px;
+}
+
+.av-email-preview-wrap {
+    padding: 16px;
+    background: #f3f4f6;
+}
+
+.av-email-preview-frame {
+    width: 100%;
+    min-height: 400px;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    background: #fff;
+    display: block;
+}
